@@ -303,7 +303,7 @@ const Tables = () => {
     <div className={styles.component}>
       <form className={styles.select} noValidate>
         <TextField id='datetime-local' label='Reservation date' type='datetime-local' value={demoContent.date} className={styles.textField} InputLabelProps={{shrink: true}}/>
-        <Button className={styles.button} component={Link} to={process.env.PUBLIC_URL + '/tables/booking/new'}>New Table</Button>
+        <Button className={styles.button} component={Link} to={process.env.PUBLIC_URL + '/tables/booking/new'}>New Reservation</Button>
         <Button className={styles.button} component={Link} to={process.env.PUBLIC_URL + '/tables/events/new'}>New Event</Button>
       </form>
 
