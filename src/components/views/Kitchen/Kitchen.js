@@ -37,16 +37,18 @@ const Kitchen = () => {
     <Paper className={styles.component}>
       <Table>
         <TableHead className={styles.head}>
-          <TableCell>Order ID</TableCell>
-          <TableCell>Status</TableCell>
-          <TableCell>Table NR</TableCell>
-          <TableCell>Task</TableCell>
-          <TableCell>Amount</TableCell>
+          <TableRow>
+            <TableCell>Order ID</TableCell>
+            <TableCell>Status</TableCell>
+            <TableCell>Table NR</TableCell>
+            <TableCell>Task</TableCell>
+            <TableCell>Amount</TableCell>
+          </TableRow>
         </TableHead>
         <TableBody>
           {demoContent.map(row => (
             <TableRow key={row.id}>
-              <TableCell component="th" scope="row">
+              <TableCell>
                 {row.id}
               </TableCell>
               <TableCell>
