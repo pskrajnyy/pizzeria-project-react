@@ -66,7 +66,7 @@ const TableEvents = () => {
               {demoData.name}
             </TableCell>
             <TableCell>
-              {demoData.thelephone}
+              {demoData.telephone}
             </TableCell>
           </TableRow>
         </TableBody>
