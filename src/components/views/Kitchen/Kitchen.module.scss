@@ -2,4 +2,10 @@
 
 .component {
   padding: $base-size;
+  width: 800px;
+  margin: 30px auto;
+}
+
+.head {
+  background-color: lighten(#345678, 40%);
 }
