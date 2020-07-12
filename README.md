@@ -1,9 +1,18 @@
+# Project description
+This is a continuation of the project for [pizzeria](https://gitlab.com/pskrajnyy/pizzeria-project). This section implements functionality for pizzeria staff.
+
+# Project objective
+The main purpose of this project was to play a little bit with:
+-React
+-Redux
+-Router
+
 # Development
 
-##URLe dostępne dzięki 'yarn start'
+##URL's available by 'yarn start'
 
-- http://localhost:3000 - bieżący projekt, czyli panel administacyjny ('webpack-dev-server')
-- http://localhost:3131 - str pizzerii dla klientów
-- http://localhost:3131/api - url API projektu
-- http://localhost:3131/api/db - podgląd całej bazy danych w API
-- http://localhost:3131/panel - stan bieżącego projektu (panelu adm.) z momentu uruchomienia 'yarn start' (strona pod tym adresem nie będzie zmieniała się *na żywo* wraz ze zmianami wprowadzonymi w plikach projektu)
+- http://localhost:3000 - administration panel for staff ('webpack-dev-server')
+- http://localhost:3131 - pizzeria page for clients
+- http://localhost:3131/api - Api project
+- http://localhost:3131/api/db - database API
+- http://localhost:3131/panel - status of the current project (adm. panel) from the moment of launching 'yarn start' (the page at this address will not change * live * along with changes made to the project files)
